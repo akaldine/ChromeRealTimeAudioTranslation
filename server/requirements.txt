@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+websockets
+numpy
+scipy
+torch --index-url https://download.pytorch.org/whl/cu121
+torchaudio --index-url https://download.pytorch.org/whl/cu121
+faster-whisper
+silero-vad
+pydub
+ctranslate2
+edge-tts
